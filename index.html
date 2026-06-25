@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WarningCG</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">WarningCG</h1>
+  </header>
+
+  <div class="content-wrapper">
+  <main class="main-content">
+    <section class="pseudo-section">
+      <label for="pseudo-input" class="visually-hidden">Pseudo</label>
+      <input
+        type="text"
+        id="pseudo-input"
+        class="pseudo-input"
+        maxlength="32"
+        spellcheck="false"
+        autocomplete="off"
+      >
+    </section>
+
+    <section class="question-section">
+      <p class="question-meta">
+        <span id="question-number">Question 1</span>
+        <span class="question-subject" id="question-subject"></span>
+      </p>
+      <h2 class="question-text" id="question-text">Chargement…</h2>
+
+      <div class="answer-area">
+        <input
+          type="text"
+          id="answer-input"
+          class="answer-input"
+          placeholder="Votre réponse…"
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button type="button" id="validate-btn" class="btn btn-primary">Valider</button>
+      </div>
+    </section>
+  </main>
+  </div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Historique des réponses">
+    <button type="button" class="sidebar-toggle" id="sidebar-toggle" aria-expanded="false" aria-controls="sidebar">
+      <span class="toggle-icon">◀</span>
+    </button>
+    <div class="sidebar-inner">
+      <h3 class="sidebar-title">Réponses</h3>
+      <ul class="history-list" id="history-list"></ul>
+    </div>
+  </aside>
+
+  <script src="js/pseudo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
